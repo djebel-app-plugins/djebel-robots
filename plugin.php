@@ -1,20 +1,20 @@
 <?php
 /*
-plugin_name: Djebel Robots
-plugin_uri: https://djebel.com/plugins/djebel-robots
-description: Serve robots.txt at the root of the site. Every crawler is let in unless the settings refuse it by name.
-version: 1.0.0
-load_priority: 20
-tags: robots, crawlers, seo
-stable_version: 1.0.0
-min_php_ver: 7.4
-min_dj_app_ver: 1.0.0
-tested_with_dj_app_ver: 1.0.0
-author_name: Svetoslav Marinov (Slavi)
-company_name: Orbisius
-author_uri: https://orbisius.com
-text_domain: djebel-plugin-robots
-license: gpl2
+dj_plugin_name: Djebel Robots
+dj_plugin_uri: https://djebel.com/plugins/djebel-robots
+dj_description: Serve robots.txt at the root of the site. Every crawler is let in unless the settings refuse it by name.
+dj_version: 1.0.0
+dj_load_priority: 20
+dj_tags: robots, crawlers, seo
+dj_stable_version: 1.0.0
+dj_min_php_ver: 7.4
+dj_min_dj_app_ver: 1.0.0
+dj_tested_with_dj_app_ver: 1.0.0
+dj_author_name: Svetoslav Marinov (Slavi)
+dj_company_name: Orbisius
+dj_author_uri: https://orbisius.com
+dj_text_domain: djebel-plugin-robots
+dj_license: gpl2
 */
 
 $obj = Djebel_Plugin_Robots::getInstance();
